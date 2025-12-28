@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+aiosmtplib
+python-multipart
+jinja2
+databases
+pydantic
+python-dotenv
